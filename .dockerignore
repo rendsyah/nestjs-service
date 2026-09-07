@@ -1,0 +1,89 @@
+# ====================================================
+# BUILD OUTPUT
+# ====================================================
+dist
+node_modules
+build
+
+# ====================================================
+# TEST & COVERAGE
+# ====================================================
+coverage
+.nyc_output
+test
+*.spec.ts
+*.test.ts
+jest.config.*
+tsconfig.e2e.json
+
+# ====================================================
+# GIT & VERSION CONTROL
+# ====================================================
+.git
+.gitignore
+.github
+.gitattributes
+
+# ====================================================
+# ENVIRONMENT & SECRETS
+# ====================================================
+.env
+.env.*
+!.env.example
+
+# ====================================================
+# CONFIG FILES (Not needed in container)
+# ====================================================
+.commitlintrc.json
+.lintstagedrc.json
+.prettierrc
+.prettierignore
+.pnpmrc
+eslint.config.mjs
+nest-cli.json
+docker-compose.yml
+Makefile
+
+# ====================================================
+# DOCKER FILES (Already in context)
+# ====================================================
+Dockerfile
+.dockerignore
+
+# ====================================================
+# IDE & EDITOR
+# ====================================================
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# ====================================================
+# OS FILES
+# ====================================================
+.DS_Store
+Thumbs.db
+
+# ====================================================
+# LOGS & CACHE
+# ====================================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache
+.parcel-cache
+.eslintcache
+.husky
+
+# ====================================================
+# DOCUMENTATION
+# ====================================================
+*.md
+docs
+CHANGELOG.md
+CONTRIBUTING.md
+LICENSE
+README.md

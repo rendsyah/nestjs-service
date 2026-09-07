@@ -1,0 +1,25 @@
+services:
+  nestjs-service:
+    container_name: nestjs-service-container
+    image: ${REGISTRY_HOST}/nestjs-service:${IMAGE_TAG:-v1.0.0}
+    restart: unless-stopped
+    ports:
+      - 127.0.0.1:${APP_PORT}:${APP_PORT}
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      TZ: Asia/Jakarta
+    volumes:
+      - ../public:/vol/public
+    logging:
+      options:
+        max-size: '10m'
+        max-file: '3'
+    networks:
+      - infra-networks
+
+networks:
+  infra-networks:
+    name: infra-networks
+    external: true
